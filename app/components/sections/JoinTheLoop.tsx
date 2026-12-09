@@ -2,6 +2,7 @@
 import "aos/dist/aos.css";
 import Image from "next/image";
 import { AppleStoreIcon, GooglePlayBlackIcon } from "../icons/svgs";
+import { getAppleStoreHref, getPlayStoreHref } from "../../utils/storeLinks";
 
 const JoinTheLoop = () => {
 
@@ -42,14 +43,14 @@ const JoinTheLoop = () => {
                 </p>
                 <div className="flex w-full items-center justify-start gap-2 flex-wrap mt-2">
                     <a
-                        href="#"
+                        href={getPlayStoreHref()}
                         aria-label="link to playstore"
                         className="hover:scale-105 transition-transform"
                     >
                         <GooglePlayBlackIcon />
                     </a>
                     <a
-                        href="#"
+                        href={getAppleStoreHref()}
                         aria-label="Link to apple store"
                         className="hover:scale-105 transition-transform"
                     >

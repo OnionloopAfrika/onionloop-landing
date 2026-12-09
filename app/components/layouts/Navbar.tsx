@@ -7,6 +7,7 @@ import { OnionLoop } from "../icons/svgs"
 import Link from "next/link"
 import { useMode } from "@/app/context/ModeContext"
 import { useRouter } from "next/navigation"
+import { openDownload } from "@/app/utils/storeLinks"
 
 export default function Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
@@ -52,7 +53,7 @@ export default function Navbar() {
               Contact Us
             </a>
             {mode === "personal" ? (
-              <button className="bg-(--primary) text-white text-sm rounded-xl px-6 py-3 transition-colors font-medium">
+              <button className="bg-(--primary) text-white text-sm rounded-xl px-6 py-3 transition-colors font-medium" onClick={() => openDownload(router.push)}>
                 Download app
               </button>
             ) : (
@@ -99,7 +100,7 @@ export default function Navbar() {
               Contact Us
             </a>
             {mode === "personal" ? (
-              <button className="bg-(--primary) text-white text-sm rounded-xl px-6 py-3 transition-colors">
+              <button className="bg-(--primary) text-white text-sm rounded-xl px-6 py-3 transition-colors" onClick={() => openDownload(router.push)}>
                 Download app
               </button>
             ) : (
@@ -114,10 +115,3 @@ export default function Navbar() {
     </nav>
   )
 }
-
-
-
-
-
-
-

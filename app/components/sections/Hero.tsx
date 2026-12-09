@@ -5,6 +5,7 @@ import { useMode } from "../../context/ModeContext";
 import Image from "next/image";
 import "aos/dist/aos.css";
 import { AppleStoreIcon, AppStoreIconOld, GooglePlayBlackIcon, HeroBackground, PlayStoreIconOld, ScanIcon } from "../icons/svgs";
+import { getAppleStoreHref, getPlayStoreHref } from "../../utils/storeLinks";
 
 export default function Hero() {
     const { mode } = useMode();
@@ -36,10 +37,10 @@ export default function Hero() {
                                 data-aos-delay="300"
                                 className="flex gap-2 pt-4 items-center justify-center md:justify-start"
                             >
-                                <a aria-label="App store icon" href="#">
+                                <a aria-label="App store icon" href={getAppleStoreHref()}>
                                     <AppStoreIconOld />
                                 </a>
-                                <a aria-label="Play store icon" href="#">
+                                <a aria-label="Play store icon" href={getPlayStoreHref()}>
                                     <PlayStoreIconOld />
                                 </a>
                             </div>
@@ -63,7 +64,7 @@ export default function Hero() {
                 </div>
             </section>
         );
-    } 
+    }
 
     return (
         <section
@@ -101,10 +102,10 @@ export default function Hero() {
                             data-aos-delay="300"
                             className="flex gap-2 pt-4 items-center justify-center md:justify-start"
                         >
-                            <a aria-label="App store icon" href="#">
+                            <a aria-label="App store icon" href={getAppleStoreHref()}>
                                 <AppleStoreIcon />
                             </a>
-                            <a aria-label="Play store icon" href="#">
+                            <a aria-label="Play store icon" href={getPlayStoreHref()}>
                                 <GooglePlayBlackIcon />
                             </a>
                         </div>

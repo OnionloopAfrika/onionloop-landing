@@ -2,6 +2,8 @@
 
 import { OnionLoop } from "@/app/components/icons/svgs";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
+import { openDownload } from "@/app/utils/storeLinks";
 import React, { useState } from "react";
 
 type Step = "selection" | "personal" | "business" | "success";
@@ -158,6 +160,7 @@ function BusinessInfo({ onNext }: { onNext: () => void }) {
 }
 
 function SuccessState() {
+  const router = useRouter();
   return (
     <div className="flex flex-col items-center text-center">
       <div className="mb-6 text-[#04907E]">
@@ -186,7 +189,7 @@ function SuccessState() {
         </ul>
       </div>
 
-      <button className="w-full bg-[#024E44] text-white py-4 px-8 rounded-xl font-bold text-lg">
+      <button className="w-full bg-[#024E44] text-white py-4 px-8 rounded-xl font-bold text-lg" onClick={() => openDownload(router.push)}>
         Download app
       </button>
     </div>
