@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useMode } from "../../context/ModeContext";
 import Steps from "./Steps";
 import { AppleStoreIcon, GooglePlayBlackIcon } from "../icons/svgs";
+import { getAppleStoreHref, getPlayStoreHref } from "../../utils/storeLinks";
 
 export default function CTA() {
     const { mode } = useMode();
@@ -24,7 +25,7 @@ export default function CTA() {
 
             <div className="w-40 h-40 md:w-100 md:h-100 rounded-full md:border-60 border-20 border-white/10 absolute -top-10 -left-10 md:top-16 md:left-[3%] pointer-events-none"></div>
             <div className="w-40 h-40 md:w-100 md:h-100 rounded-full md:border-60 border-20 border-white/10 absolute -bottom-10 -right-10 md:bottom-16 md:right-[3%] pointer-events-none"></div>
-            
+
             <div className="relative z-10">
                 <Steps />
             </div>
@@ -32,17 +33,17 @@ export default function CTA() {
             <div className="relative z-10 pb-10">
                 {mode === "personal" ? (
                     <div className="flex w-full items-center justify-center gap-2 py-4 px-4">
-                        <a href="#" className="shrink-0" aria-label="link to playstore">
+                        <a href={getPlayStoreHref()} className="shrink-0" aria-label="link to playstore">
                             <GooglePlayBlackIcon />
                         </a>
-                        <a href="#" className="shrink-0" aria-label="Link to apple store">
+                        <a href={getAppleStoreHref()} className="shrink-0" aria-label="Link to apple store">
                             <AppleStoreIcon />
                         </a>
                     </div>
                 ) : (
                     <div className="px-4">
-                            <Link href={"/onboarding"} className="inline-block bg-[#F7F7F7] text-(--primary) px-8 py-4 rounded-xl font-medium hover:bg-white/80 transition-colors">
-                                Open Your  Business Account
+                        <Link href={"/onboarding"} className="inline-block bg-[#F7F7F7] text-(--primary) px-8 py-4 rounded-xl font-medium hover:bg-white/80 transition-colors">
+                            Open Your  Business Account
                         </Link>
                     </div>
                 )}
