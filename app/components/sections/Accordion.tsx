@@ -43,7 +43,7 @@ const Accordion = () => {
     const [openIndex, setOpenIndex] = useState<number | null>(null);
 
     return (
-        <div className="w-full min-h-[85dvh] max-w-7xl mx-auto px-4 relative overflow-hidden">
+        <div className="w-full min-h-[85dvh] max-w-7xl mx-auto px-4  md:px-4 xl:px-0 xl:px-0 relative overflow-hidden">
             <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">
                 {/* <AccordionBg /> */}
             </div>

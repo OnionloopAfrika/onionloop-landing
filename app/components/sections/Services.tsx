@@ -137,7 +137,7 @@ export default function Services() {
             <CornerSvg className="top-0 right-0 scale-x-[-1]" />
             <CornerSvg className="bottom-0 left-0 scale-y-[-1]" />
             <CornerSvg className="bottom-0 right-0 scale-[-1]" />
-            <div className="w-full max-w-7xl mx-auto px-4 md:px-4 lg:px-0 relative z-10">
+            <div className="w-full max-w-7xl mx-auto px-4  md:px-4 xl:px-0   relative z-10">
 
                 <header data-aos="fade-up" className="w-full flex flex-col items-center justify-center pt-8 md:pt-12">
                     <div className="bg-[#CCEA6F80] text-(--primary) flex items-center justify-center gap-2 px-5 py-2.5 rounded-full mb-6 font-medium text-sm md:text-base">
@@ -154,7 +154,7 @@ export default function Services() {
                             <button
                                 key={tier.id}
                                 onClick={() => setActiveTier(index)}
-                                className={`md:px-4 md:py-2 p-2 rounded-full text-sm md:text-base font-medium transition-colors ${activeTier === index ? 'bg-white text-(--primary) font-semibold' : 'text-[#98A2B3] hover:text-(--primary)'}`}
+                                className={` md:px-4 xl:px-0 md:py-2 p-2 rounded-full text-sm md:text-base font-medium transition-colors ${activeTier === index ? 'bg-white text-(--primary) font-semibold' : 'text-[#98A2B3] hover:text-(--primary)'}`}
                             >
                                 {tier.name}
                             </button>

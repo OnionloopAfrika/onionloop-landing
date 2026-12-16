@@ -44,7 +44,7 @@ const Page = () => {
                     </ul>
                 </div>
             </div>
-            <div className="w-full max-w-7xl mx-auto px-4 md:px-4 lg:px-0 mt-10">
+            <div className="w-full max-w-7xl mx-auto px-4  md:px-4 xl:px-0   mt-10">
                 <div className="w-full mx-auto space-y-4">
                     {faqs.map((item, index) => {
                         const isOpen = openIndex === index;
