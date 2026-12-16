@@ -21,7 +21,7 @@ const JoinTheLoop = () => {
                     src="/mobileapp.png"
                     alt="Hero Personal"
                     fill
-                    className="object-contain"
+                    className="object-contain md:object-bottom lg:object-center"
                     sizes="(max-width: 768px) 100vw, 40vw"
                 />
             </div>
