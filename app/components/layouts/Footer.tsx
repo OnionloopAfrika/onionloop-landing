@@ -134,14 +134,14 @@ export default function Footer() {
   }
 
   const renderNewsletterInput = (isMobile: boolean) => (
-    <div className={isMobile ? "w-full" : ""}>
+    <div className={isMobile ? "w-full" : "w-full lg:w-auto"}>
       <form onSubmit={handleSubscribe} className="border border-gray-300 flex gap-2 rounded-lg overflow-hidden focus-within:ring-1 focus-within:ring-(--primary)">
         <input
           type="email"
           value={email}
           onChange={(e) => setEmail(e.target.value)}
           placeholder={footerData.newsletter.placeholder}
-          className="flex-1 px-3 py-3 text-sm outline-none md:w-100 w-full"
+          className="flex-1 px-3 py-3 text-sm outline-none lg:w-100 w-full"
         />
         <button
           type="submit"
@@ -221,12 +221,12 @@ export default function Footer() {
           <OnionSvg />
         </div>
         <div className="relative z-10 flex flex-col justify-between items-start gap-12 pb-8 border-b border-dotted border-gray-300">
-          <div className="w-full flex items-center justify-between">
-            <div className="max-w-sm">
+          <div className="w-full flex flex-col lg:flex-row lg:items-center lg:justify-between">
+            <div className="lg:max-w-sm">
               <h3 className="text-lg font-bold text-(--primary) mb-2">{footerData.newsletter.title}</h3>
               <p className="text-sm text-(--text-tertiary) mb-4">{footerData.newsletter.description}</p>
             </div>
-            <div className="max-w-sm w-full flex flex-col items-end">
+            <div className="w-full lg:max-w-sm flex flex-col lg:items-end">
               {renderNewsletterInput(false)}
             </div>
           </div>

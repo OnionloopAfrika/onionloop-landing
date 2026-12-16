@@ -17,7 +17,7 @@ const Page = () => {
 
     return (
         <div className="w-full overflow-hidden">
-            <div className="w-full py-16 md:py-24 px-4 md:px-4 lg:px-0 about-gradient min-h-[60dvh] flex items-center justify-center">
+            <div className="w-full py-16 md:py-24 px-4  md:px-4 xl:px-0   about-gradient min-h-[60dvh] flex items-center justify-center">
                 <div className="w-full about-gradient absolute top-0 bottom-0 right-0 h-145 -z-1"></div>
                 <div
                     className="w-full max-w-2xl mx-auto flex flex-col items-center justify-center text-center gap-6"
@@ -56,7 +56,7 @@ const Page = () => {
                 </div>
             </div>
 
-            <div className="w-full max-w-7xl mx-auto grid-cols-1 md:grid-cols-2 gap-8 grid px-4 md:px-4 lg:px-0 mt-[100px] justify-center items-center">
+            <div className="w-full max-w-7xl mx-auto grid-cols-1 md:grid-cols-2 gap-8 grid px-4  md:px-4 xl:px-0   mt-[100px] justify-center items-center">
                 {/* grid 1 */}
                 <div className="w-full max-w-150 h-full mx-auto justify-start" data-aos="fade-right">
                     <h1 className="text-left font-bold text-2xl md:text-4xl text-(--text-main)">Built on Research, not
@@ -75,7 +75,7 @@ const Page = () => {
                 </div>
             </div>
 
-            <div className="w-full max-w-7xl mx-auto grid-cols-1 md:grid-cols-2 grid px-4 md:px-4 lg:px-0 mt-[100px] justify-center items-center gap-8">
+            <div className="w-full max-w-7xl mx-auto grid-cols-1 md:grid-cols-2 grid px-4  md:px-4 xl:px-0   mt-[100px] justify-center items-center gap-8">
                 <div className="w-full max-w-150 h-full mx-auto" data-aos="fade-right">
                     <span className="text-(--primary) inline-flex justify-center items-center bg-[#CCEA6F80] gap-2 px-4 py-2 rounded-full font-bold">
                         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -117,7 +117,7 @@ const Page = () => {
                 </div>
             </div>
 
-            <div className="w-full max-w-7xl mx-auto grid-cols-1 md:grid-cols-2 gap-8 grid px-4 md:px-4 lg:px-0 mt-[100px] mb-20 justify-center items-center">
+            <div className="w-full max-w-7xl mx-auto grid-cols-1 md:grid-cols-2 gap-8 grid px-4  md:px-4 xl:px-0   mt-[100px] mb-20 justify-center items-center">
                 <div
                     className="rounded-2xl bg-[#F7F7F7] p-6 flex flex-col items-start justify-center gap-2 max-w-150 mx-auto"
                     data-aos="fade-up"

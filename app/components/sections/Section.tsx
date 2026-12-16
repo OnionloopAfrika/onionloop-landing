@@ -92,7 +92,7 @@ const Section = () => {
     const router = useRouter()
 
     return (
-        <div className="w-full max-w-7xl mx-auto">
+        <div className="w-full max-w-7xl mx-auto px-4  md:px-4 xl:px-0  ">
             <header className="w-full flex flex-col items-center justify-center">
                 <div
                     data-aos="fade-up"
@@ -112,7 +112,7 @@ const Section = () => {
                 </h1>
             </header>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mt-10 max-w-4xl mx-auto p-3 md:px-4 lg:px-0">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mt-10 max-w-4xl mx-auto p-3  md:px-4 xl:px-0 ">
                 {data.map((item, index) => (
                     <div
                         key={index}
@@ -154,7 +154,7 @@ const Section = () => {
             </div>
 
             {mode === "business" && (
-                <div className="w-full max-w-7xl mx-auto mt-20 p-4 md:px-4 lg:px-0 border-t border-gray-100" id="agents">
+                <div className="w-full max-w-7xl mx-auto mt-20 p-4 md:px-6 lg:px-4 xl:px-0 border-t border-gray-100" id="agents">
                     <header className="w-full">
                         <div
                             data-aos="fade-up"
@@ -174,7 +174,7 @@ const Section = () => {
                         </h1>
                     </header>
 
-                    <div style={{ overflow: "clip" }} className="w-full flex flex-col-reverse md:flex-row justify-center items-center gap-12 my-12">
+                    <div style={{ overflow: "clip" }} className="w-full flex flex-col-reverse lg:flex-row justify-center items-center gap-10 lg:gap-12 my-12">
                         <div className="w-full space-y-6">
                             {agentData.map((a, index) => (
                                 <div
@@ -201,7 +201,7 @@ const Section = () => {
                         <div
                             data-aos="fade-down"
                             style={{ overflow: "clip" }}
-                            className="w-full max-w-md aspect-square rounded-3xl overflow-hidden shrink-0 relative shadow-xl"
+                            className="w-full max-w-md md:max-w-full lg:max-w-md aspect-square md:aspect-[16/10] lg:aspect-square rounded-3xl overflow-hidden shrink-0 relative shadow-xl"
                         >
                             <Image
                                 src="/ol-agent.png"
