@@ -61,7 +61,7 @@ export default function ProductDropdown({ onItemClick }: ProductDropdownProps) {
         onClick={() => setIsOpen(!isOpen)}
         onMouseEnter={handleMouseEnter}
         onMouseLeave={handleMouseLeave}
-        className="flex items-center justify-center gap-2 w-full md:w-auto text-sm text-(--text-main) hover:text-gray-900 transition-colors py-3 md:py-2 px-4 md:px-0"
+        className="flex items-center justify-center gap-2 w-full md:w-auto text-sm text-(--text-main) hover:text-gray-900 transition-colors py-3 md:py-2 px-4 md:px-4 lg:px-0"
       >
         Product
         <ChevronDownIcon isOpen={isOpen} />

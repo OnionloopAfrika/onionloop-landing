@@ -6,7 +6,7 @@ import ContactForm from "../contact/ContactForm";
 import Image from "next/image";
 
 const Page = () => {
-        const [openIndex, setOpenIndex] = useState<number | null>(null);
+    const [openIndex, setOpenIndex] = useState<number | null>(null);
     return (
         <div className="w-full">
             <div className="w-full py-16 md:py-24 px-4 md:px-6 about-gradient min-h-[60dvh] flex items-center justify-center">
@@ -44,45 +44,45 @@ const Page = () => {
                     </ul>
                 </div>
             </div>
-        <div className="w-full max-w-7xl mx-auto px-4 md:px-0 mt-10">
-            <div className="w-full mx-auto space-y-4">
-                {faqs.map((item, index) => {
-                    const isOpen = openIndex === index;
+            <div className="w-full max-w-7xl mx-auto px-4 md:px-4 lg:px-0 mt-10">
+                <div className="w-full mx-auto space-y-4">
+                    {faqs.map((item, index) => {
+                        const isOpen = openIndex === index;
 
-                    return (
-                        <div
-                            key={item.question}
-                            data-aos="fade-up"
-                            data-aos-delay={index * 100}
-                            className="border border-gray-200 rounded-xl overflow-hidden bg-white"
-                        >
-                            <div className="h-16 flex items-center">
-                                <button
-                                    onClick={() => setOpenIndex(isOpen ? null : index)}
-                                    className="w-full flex items-center justify-between px-6 text-left font-medium text-gray-900 gap-2"
-                                >
-                                    <span className="leading-none inline-flex w-[95%] text-sm">{item.question}</span>
-                                    <ChevronDownIcon isOpen={isOpen} />
-                                </button>
-                            </div>
+                        return (
+                            <div
+                                key={item.question}
+                                data-aos="fade-up"
+                                data-aos-delay={index * 100}
+                                className="border border-gray-200 rounded-xl overflow-hidden bg-white"
+                            >
+                                <div className="h-16 flex items-center">
+                                    <button
+                                        onClick={() => setOpenIndex(isOpen ? null : index)}
+                                        className="w-full flex items-center justify-between px-6 text-left font-medium text-gray-900 gap-2"
+                                    >
+                                        <span className="leading-none inline-flex w-[95%] text-sm">{item.question}</span>
+                                        <ChevronDownIcon isOpen={isOpen} />
+                                    </button>
+                                </div>
 
-                            {isOpen && (
-                                <div
-                                    className={`grid transition-all duration-300 ${isOpen
+                                {isOpen && (
+                                    <div
+                                        className={`grid transition-all duration-300 ${isOpen
                                             ? "grid-rows-[1fr] opacity-100"
                                             : "grid-rows-[0fr] opacity-0"
-                                        }`}
-                                >
-                                    <div className="overflow-hidden px-6 pb-6 text-(--text-tertiary) text-sm">
-                                        {item.answer}
+                                            }`}
+                                    >
+                                        <div className="overflow-hidden px-6 pb-6 text-(--text-tertiary) text-sm">
+                                            {item.answer}
+                                        </div>
                                     </div>
-                                </div>
-                            )}
-                        </div>
-                    );
-                })}
+                                )}
+                            </div>
+                        );
+                    })}
+                </div>
             </div>
-        </div>
             {/* ================= CONTACT FORM ================= */}
             <div
                 data-aos="fade-up"
