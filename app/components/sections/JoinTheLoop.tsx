@@ -8,7 +8,7 @@ const JoinTheLoop = () => {
 
     return (
         <div
-            className="w-full max-w-7xl bg-(--primary) rounded-[48px] flex flex-col-reverse md:flex-row justify-center items-stretch mx-auto gap-6 relative overflow-hidden mb-20 pt-8"
+            className="w-full max-w-6xl bg-(--primary) rounded-[48px] flex flex-col-reverse md:flex-row justify-center items-stretch mx-auto gap-6 relative overflow-hidden mb-20 pt-8"
             data-aos="fade-up"
 
         >

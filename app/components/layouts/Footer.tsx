@@ -216,7 +216,7 @@ export default function Footer() {
         </div>
       </div>
 
-      <div className="hidden md:block max-w-7xl mx-auto">
+      <div className="hidden md:block max-w-6xl mx-auto">
         <div className="absolute bottom-10 w-150 h-150 z-0 pointer-events-none">
           <OnionSvg />
         </div>

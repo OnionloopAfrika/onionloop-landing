@@ -105,7 +105,7 @@ export default function Steps() {
   return (
     <section className="py-16 px-4  md:px-4 xl:px-0   overflow-hidden">
       <div
-        className="max-w-7xl mx-auto border-[3px] border-[#CCEA6F] rounded-[40px] p-8 md:p-8 bg-white"
+        className="max-w-6xl mx-auto border-[3px] border-[#CCEA6F] rounded-[40px] p-8 md:p-8 bg-white"
         data-aos="fade-up"
       >
         <div className="hidden md:flex justify-between overflow-clip ">
