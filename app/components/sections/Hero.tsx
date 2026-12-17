@@ -15,7 +15,7 @@ export default function Hero() {
             <section
                 className="w-full mx-auto py-16 md:py-24 px-4 md:px-6 bg-gradient min-h-[70dvh] relative overflow-hidden"
             >
-                <div className="max-w-7xl mx-auto">
+                <div className="max-w-6xl mx-auto">
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-2 items-center">
 
                         <div className="space-y-4 z-10 text-center md:text-left">
@@ -72,7 +72,7 @@ export default function Hero() {
         >
             <div className="w-full bg-(--primary) absolute top-0 bottom-0 right-0 h-175 -z-1"></div>
 
-            <div className="max-w-7xl mx-auto relative">
+            <div className="max-w-6xl mx-auto relative">
                 <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 overflow-hidden">
                     <HeroBackground />
                 </div>

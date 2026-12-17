@@ -92,7 +92,7 @@ const Section = () => {
     const router = useRouter()
 
     return (
-        <div className="w-full max-w-7xl mx-auto px-4  md:px-4 xl:px-0  ">
+        <div className="w-full max-w-6xl mx-auto px-4  md:px-4 xl:px-0  ">
             <header className="w-full flex flex-col items-center justify-center">
                 <div
                     data-aos="fade-up"
@@ -154,7 +154,7 @@ const Section = () => {
             </div>
 
             {mode === "business" && (
-                <div className="w-full max-w-7xl mx-auto mt-20 p-4 md:px-6 lg:px-4 xl:px-0 border-t border-gray-100" id="agents">
+                <div className="w-full max-w-6xl mx-auto mt-20 p-4 md:px-6 lg:px-4 xl:px-0 border-t border-gray-100" id="agents">
                     <header className="w-full">
                         <div
                             data-aos="fade-up"

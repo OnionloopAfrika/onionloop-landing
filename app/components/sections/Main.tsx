@@ -134,7 +134,7 @@ const Main = () => {
             <CornerSvg className="top-0 right-0 scale-x-[-1]" />
             <CornerSvg className="-bottom-10 left-0 scale-y-[-1]" />
             <CornerSvg className="-bottom-10 right-0 scale-[-1]" />
-            <main className="w-full max-w-7xl mx-auto mt-4 md:mt-8 pb-20 relative z-0">
+            <main className="w-full max-w-6xl mx-auto mt-4 md:mt-8 pb-20 relative z-0">
 
                 {mode === "business" && (
                     <>

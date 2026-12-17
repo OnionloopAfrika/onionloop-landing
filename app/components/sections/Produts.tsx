@@ -58,7 +58,7 @@ export const FeatureSection: React.FC<PaymentSectionProps> = ({
   gridData,
 }) => {
   return (
-    <div className="w-full max-w-7xl mx-auto px-4 py-16 md:py-24 text-gray-900" >
+    <div className="w-full max-w-6xl mx-auto px-4 py-16 md:py-24 text-gray-900" >
 
       <div className="flex flex-col md:flex-row items-center justify-between gap-12 mb-32">
         <div
@@ -82,7 +82,7 @@ export const FeatureSection: React.FC<PaymentSectionProps> = ({
           style={{ overflow: "clip" }}
         >
           <div className="absolute inset-0 transform rotate-45 scale-75 rounded-3xl -z-10 blur-xl opacity-60" />
-          
+
           <div className="relative z-10">
             <img
               src={heroData.imageSrc}
